@@ -5,8 +5,8 @@ import React from "react";
 import { createRoot } from "react-dom/client";
 import "./styles.css";
 
-const repoUrl = "https://github.com/vasu-devs/JustHireMe";
-const coffeeUrl = "https://buymeacoffee.com/vasu.devs";
+const repoUrl = "https://github.com/Zhrasa/justhireme";
+const coffeeUrl = repoUrl;
 const releaseNotice = {
   title: "Release assets are publishing.",
   copy: "The newest build is being prepared by GitHub Actions. Download links fall back to the releases page until platform installers are available.",
@@ -682,9 +682,7 @@ function App() {
           {navItems.map((item) => <a key={item} href={`#${item.toLowerCase().replace(" ", "-")}`}>{item}</a>)}
         </nav>
         <div className="header-actions">
-          <a className="header-link hide-mobile" href="https://vasudev.live"><Icon name="globe" /> <span>Portfolio</span></a>
-          <a className="header-link hide-mobile" href="https://x.com/vasu_devs"><Icon name="xlogo" /> <span>X</span></a>
-          <a className="header-link support-link" href={coffeeUrl}><Icon name="coffee" /> <span>Support</span></a>
+          <a className="header-link support-link" href={repoUrl}><Icon name="github" /> <span>GitHub</span></a>
           <a className="header-link" href={repoUrl}><Icon name="github" /> <span>GitHub</span></a>
         </div>
       </header>
@@ -894,16 +892,14 @@ function App() {
             <a className="button secondary" href={repoUrl}><Icon name="github" /> View source</a>
           </div>
           <div className="creator-links" aria-label="Creator links">
-            <a href="https://vasudev.live">vasudev.live</a>
-            <a href="https://x.com/vasu_devs">@vasu_devs</a>
-            <a href={coffeeUrl}>Buy me a coffee</a>
+            <a href={repoUrl}>github.com/Zhrasa/justhireme</a>
           </div>
         </section>
       </main>
 
       <footer>
         <span>JustHireMe</span>
-        <span>By Vasudev - vasudev.live - @vasu_devs - buymeacoffee.com/vasu.devs</span>
+        <span>By Zhrasa — github.com/Zhrasa/justhireme</span>
       </footer>
     </>
   );

@@ -1,6 +1,6 @@
 import { json, send } from "./_counter.js";
 
-const DEFAULT_REPO = "vasu-devs/JustHireMe";
+const DEFAULT_REPO = "Zhrasa/justhireme";
 const VALID_KINDS = new Set(["feedback", "review"]);
 
 function cleanText(value, limit) {

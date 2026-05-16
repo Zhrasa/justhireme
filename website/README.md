@@ -46,7 +46,7 @@ SET justhireme:downloads:linux <linux-total>
 
 ## Release Downloads
 
-The platform download buttons are powered by `api/releases.js`, which reads the latest GitHub release from `vasu-devs/JustHireMe` and maps release assets to:
+The platform download buttons are powered by `api/releases.js`, which reads the latest GitHub release from `Zhrasa/justhireme` and maps release assets to:
 
 - Windows: `.exe`, `.msi`, `.msix`, or asset names containing `windows`, `win32`, `win64`
 - macOS: `.dmg`, `.pkg`, or asset names containing `mac`, `darwin`, `apple`
@@ -62,10 +62,10 @@ To create GitHub issues from submissions, add:
 
 ```txt
 GITHUB_FEEDBACK_TOKEN=...
-GITHUB_FEEDBACK_REPO=vasu-devs/JustHireMe
+GITHUB_FEEDBACK_REPO=Zhrasa/justhireme
 ```
 
-The token needs permission to create issues on the target repository. `GITHUB_FEEDBACK_REPO` is optional and defaults to `vasu-devs/JustHireMe`.
+The token needs permission to create issues on the target repository. `GITHUB_FEEDBACK_REPO` is optional and defaults to `Zhrasa/justhireme`.
 
 Create these labels in the repository for a cleaner feedback inbox:
 
@@ -77,7 +77,7 @@ review
 
 Then use filtered issue pages:
 
-- Feedback inbox: `https://github.com/vasu-devs/JustHireMe/issues?q=is%3Aissue%20label%3Awebsite-feedback`
-- Reviews only: `https://github.com/vasu-devs/JustHireMe/issues?q=is%3Aissue%20label%3Areview`
+- Feedback inbox: `https://github.com/Zhrasa/justhireme/issues?q=is%3Aissue%20label%3Awebsite-feedback`
+- Reviews only: `https://github.com/Zhrasa/justhireme/issues?q=is%3Aissue%20label%3Areview`
 
 Feedback and review submissions are delivered through GitHub issues only. If GitHub issue delivery is not configured, the endpoint returns `202` and the page tells the visitor that delivery setup is still needed.

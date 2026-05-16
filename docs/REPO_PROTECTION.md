@@ -1,6 +1,6 @@
 # Repository Protection
 
-Use this checklist for `vasu-devs/JustHireMe` now that the project has public traction.
+Use this checklist for `Zhrasa/justhireme` now that the project has public traction.
 
 ## Branch Protection For `main`
 
@@ -54,5 +54,5 @@ Website feedback issues should use these labels:
 Filtered inbox:
 
 ```txt
-https://github.com/vasu-devs/JustHireMe/issues?q=is%3Aissue%20label%3Awebsite-feedback
+https://github.com/Zhrasa/justhireme/issues?q=is%3Aissue%20label%3Awebsite-feedback
 ```

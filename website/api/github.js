@@ -1,4 +1,4 @@
-const REPO = "vasu-devs/JustHireMe";
+const REPO = "Zhrasa/justhireme";
 
 export default async function handler(request, response) {
   if (request.method !== "GET") {
@@ -46,7 +46,7 @@ export default async function handler(request, response) {
       forks: null,
       pullRequests: null,
       openIssues: null,
-      url: "https://github.com/vasu-devs/JustHireMe",
+      url: "https://github.com/Zhrasa/justhireme",
     });
   }
 }

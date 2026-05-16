@@ -1,4 +1,4 @@
-const REPO = "vasu-devs/JustHireMe";
+const REPO = "Zhrasa/justhireme";
 const RELEASES_URL = `https://github.com/${REPO}/releases`;
 const TAGS_URL = `https://github.com/${REPO}/tags`;
 

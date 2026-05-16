@@ -6,12 +6,12 @@
   "license": "AGPL-3.0-only",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vasu-devs/JustHireMe.git"
+    "url": "https://github.com/Zhrasa/justhireme.git"
   },
   "bugs": {
-    "url": "https://github.com/vasu-devs/JustHireMe/issues"
+    "url": "https://github.com/Zhrasa/justhireme/issues"
   },
-  "homepage": "https://github.com/vasu-devs/JustHireMe#readme",
+  "homepage": "https://github.com/Zhrasa/justhireme#readme",
   "type": "module",
   "scripts": {
     "dev": "vite",

@@ -9,7 +9,7 @@ import zipfile
 from pathlib import Path
 
 
-_RELEASE_DOWNLOAD_BASE = "https://github.com/vasu-devs/JustHireMe/releases/latest/download"
+_RELEASE_DOWNLOAD_BASE = "https://github.com/Zhrasa/justhireme/releases/latest/download"
 
 
 def browser_runtime_dir() -> Path:

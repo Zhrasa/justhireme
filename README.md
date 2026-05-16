@@ -16,7 +16,7 @@
   <img alt="Local First" src="https://img.shields.io/badge/local--first-yes-0ea5e9?style=for-the-badge">
   <img alt="Desktop: Tauri" src="https://img.shields.io/badge/desktop-Tauri-24c8db?style=for-the-badge">
   <img alt="Backend: Python" src="https://img.shields.io/badge/backend-Python_3.13-3776ab?style=for-the-badge">
-  <a href="https://github.com/sponsors/vasu-devs"><img alt="GitHub Sponsors" src="https://img.shields.io/github/sponsors/vasu-devs?style=for-the-badge&logo=githubsponsors&label=Sponsor&color=EA4AAA"></a>
+  <a href="https://github.com/Zhrasa/justhireme"><img alt="GitHub" src="https://img.shields.io/badge/github-Zhrasa%2Fjusthireme-24292e?style=for-the-badge&logo=github"></a>
 </p>
 
 <p align="center">
@@ -39,11 +39,11 @@
 
 ## Star History
 
-<a href="https://www.star-history.com/?repos=vasu-devs%2FJustHireMe&type=timeline&legend=top-left">
+<a href="https://www.star-history.com/?repos=Zhrasa%2Fjusthireme&type=timeline&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=vasu-devs/JustHireMe&type=timeline&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=vasu-devs/JustHireMe&type=timeline&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=vasu-devs/JustHireMe&type=timeline&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Zhrasa/justhireme&type=timeline&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Zhrasa/justhireme&type=timeline&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Zhrasa/justhireme&type=timeline&legend=top-left" />
  </picture>
 </a>
 
@@ -270,7 +270,7 @@ JustHireMe/
 
 Use this path if you are not a developer and just want to run JustHireMe.
 
-1. Open the latest [GitHub Release](https://github.com/vasu-devs/JustHireMe/releases/latest).
+1. Open the latest [GitHub Release](https://github.com/Zhrasa/justhireme/releases/latest).
 2. Download the `JustHireMe_*_x64-setup.exe` installer.
 3. Run the installer.
 4. If Windows SmartScreen appears, click **More info**, then **Run anyway**.
@@ -298,7 +298,7 @@ Optional:
 Use this path if you just want to inspect the UI, design direction, or frontend code.
 
 ```bash
-git clone https://github.com/vasu-devs/JustHireMe.git
+git clone https://github.com/Zhrasa/justhireme.git
 cd JustHireMe
 npm install
 npm run dev
@@ -311,7 +311,7 @@ This starts the Vite frontend only. Backend-backed workflows may show empty, moc
 Use this path if you want the Tauri shell and Python backend sidecar.
 
 ```bash
-git clone https://github.com/vasu-devs/JustHireMe.git
+git clone https://github.com/Zhrasa/justhireme.git
 cd JustHireMe
 npm install
 cd backend
