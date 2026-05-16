@@ -1,3 +1,9 @@
+<!-- PORTFOLIO NOTICE -->
+> **Portfolio / Learning Copy** — This repository is a personal duplicate of [vasu-devs/justhireme](https://github.com/vasu-devs/justhireme) created by [@Zhrasa](https://github.com/Zhrasa) for portfolio and learning purposes.
+> The original project is built and maintained by [Vasudev Siddh (vasu-devs)](https://github.com/vasu-devs). All original attribution, the LICENSE (AGPL-3.0-only), and the NOTICE file are preserved unchanged as required by the license.
+
+---
+
 <h1 align="center">JustHireMe</h1>
 
 <p align="center">
