@@ -610,6 +610,17 @@ Near-term priorities:
 
 ---
 
+## Contributors
+
+| Name | GitHub | Role |
+| --- | --- | --- |
+| Zhrasa | [@Zhrasa](https://github.com/Zhrasa) | Fork maintainer |
+| Vasudev Siddh | [@vasu-devs](https://github.com/vasu-devs) | Original author |
+
+See [CONTRIBUTORS.md](CONTRIBUTORS.md) for the full list.
+
+---
+
 ## License
 
 JustHireMe is open source under the [GNU Affero General Public License v3.0 only](LICENSE).
